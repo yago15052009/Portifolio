@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    --card: rgba(255,255,255,0.95);
+    --text: #333;
+    --accent: #3498db;
+}
+
+[data-theme="dark"] {
+    --bg: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+    --card: rgba(40,40,40,0.95);
+    --text: #fff;
+    --accent: #3498db;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: all 0.3s;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+.menu {
+    background: var(--card);
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    color: var(--accent);
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.link {
+    text-decoration: none;
+    color: var(--text);
+}
+
+.link:hover, .link.ativo {
+    color: var(--accent);
+}
+
+.theme-btn {
+    background: var(--accent);
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.conteudo {
+    max-width: 800px;
+    margin: 100px auto 50px;
+    padding: 2rem;
+    background: var(--card);
+    min-height: calc(100vh - 200px);
+}
+
+h1 {
+    color: var(--accent);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+h2 {
+    color: var(--accent);
+    margin: 1.5rem 0 1rem;
+}
+
+ul {
+    list-style: none;
+    margin-bottom: 2rem;
+}
+
+li {
+    padding: 0.5rem;
+    margin-bottom: 0.5rem;
+
+}
+
+.fade {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s;
+    margin-bottom: 2rem;
+}
+
+.fade.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.rodape {
+    background: var(--card);
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: auto;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+}
+
+.rodape p {
+    margin: 0.5rem 0;
+    font-size: 0.9rem;
+}
+
+.rodape a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.rodape a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .links {
+        display: none;
+    }
+    
+    .conteudo {
+        margin: 80px 15px 30px;
+        padding: 1.5rem;
+    }
+}

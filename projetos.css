@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #2c3e50;
+    --card: #fff;
+    --text: #333;
+    --accent: #3498db;
+}
+
+[data-theme="dark"] {
+    --bg: #1a1a1a;
+    --card: #333;
+    --text: #fff;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+.navegacao {
+    background: var(--card);
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+.caixa {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    color: var(--accent);
+}
+
+.links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.item {
+    text-decoration: none;
+    color: var(--text);
+}
+
+.item:hover, .item.ativo {
+    color: var(--accent);
+}
+
+.botao {
+    background: var(--accent);
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+}
+
+.hamburguer {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.hamburguer span {
+    width: 25px;
+    height: 3px;
+    background: var(--text);
+    margin: 3px 0;
+    display: block;
+}
+
+.conteudo {
+    margin: 100px auto;
+    padding: 2rem;
+}
+
+.conteudo .caixa {
+    max-width: 600px;
+    display: block;
+}
+
+h1 {
+    color: var(--accent);
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.lista {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.cartao {
+    background: var(--card);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+    border-left: 3px solid var(--accent);
+}
+
+.cartao h3 {
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+}
+
+.cartao p {
+    color: var(--text);
+    margin-bottom: 1rem;
+}
+
+.link {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+.rodape {
+    background: var(--card);
+    text-align: center;
+    padding: 1rem;
+}
+
+@media (max-width: 768px) {
+    .hamburguer {
+        display: block;
+    }
+    
+    .links {
+        display: none;
+    }
+    
+    .conteudo {
+        margin: 80px 0;
+        padding: 1rem;
+    }
+}
